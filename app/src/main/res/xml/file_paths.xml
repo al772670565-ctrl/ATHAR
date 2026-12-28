@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path
+        name="athar_photos"
+        path="athar_photos/" />
+    <files-path
+        name="athar_documents"
+        path="athar_documents/" />
+    <cache-path
+        name="camera_temp"
+        path="." />
+</paths>

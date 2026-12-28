@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">أثَر • ATHAR</string>
+    <string name="app_tagline">الذاكرة المكانية لمنزلك وأغراضك</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_places">الأماكن</string>
+    <string name="nav_containers">الصناديق</string>
+    <string name="nav_search">البحث</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="nav_spatial">المجسم</string>
+    <string name="action_add_property">إضافة مكان</string>
+    <string name="action_add_item">تسجيل غرض</string>
+    <string name="action_add_container">إنشاء صندوق</string>
+    <string name="action_add_room">إضافة غرفة</string>
+    <string name="action_add_building">إضافة مبنى</string>
+    <string name="action_add_floor">إضافة طابق</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_edit">تعديل</string>
+    <string name="action_move">نقل الغرض</string>
+    <string name="action_back">رجوع</string>
+    <string name="search_hint">ابحث عن غرض، صندوق، غرفة، أو تصنيف…</string>
+    <string name="empty_home_title">ابدأ ببناء ذاكرة مكانك</string>
+    <string name="empty_home_subtitle">أضف منزلك أو مكتبك أو مستودعك، ثم نظّم الغرف والصناديق والأغراض محليًا بكل خصوصية.</string>
+    <string name="local_first_badge">محلي بالكامل • يعمل بدون إنترنت</string>
+</resources>

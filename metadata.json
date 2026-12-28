@@ -1,0 +1,6 @@
+{
+  "name": "أثَر • ATHAR",
+  "description": "نظام ذاكرة مكانية محلي لإدارة وتنظيم الأماكن والغرف والصناديق والأغراض",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
